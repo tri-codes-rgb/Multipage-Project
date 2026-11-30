@@ -35,9 +35,9 @@ body /*set background color to blackish*/ {
   background-color: #181D24;
 }
 
-.menu a:hover /*change color of links on hover*/ {          
-  color: #aaaaaa;
-}
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
 
 h1 /*set color of h1*/{
   color:#E3D8C5;

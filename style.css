@@ -41,6 +41,7 @@ body /*set background color to blackish*/ {
 
 h1 /*set color of h1*/{
   color:#E3D8C5;
+  text-allign: center;
   margin-left: 20px;
   margin-right: 20px;
   ;

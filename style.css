@@ -35,16 +35,9 @@ body /*set background color to blackish*/ {
   background-color: #181D24;
 }
 
-ul.menu li a {
-  display: block;
-  color: #f1f1f1;
-  padding: 14px 16px;
-  text-decoration: none;
+.menu a:hover /*change color of links on hover*/ {          
+  color: #aaaaaa;
 }
-
-ul.menu li a:hover {
-  background-color: #dddddd;
-  color: black;
 
 h1 /*set color of h1*/{
   color:#E3D8C5;
@@ -56,4 +49,3 @@ h1 /*set color of h1*/{
   outline: 2px solid red;
 }
   
-

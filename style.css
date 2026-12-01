@@ -47,8 +47,9 @@ h1 /*set color of h1*/{
 }
 
 #origin {
-  padding: 15px;
+  padding: 13px;
   background-color: #1f2640;
+  margin-bottom: 10px
 }
 
 #movies {

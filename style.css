@@ -46,6 +46,11 @@ h1 /*set color of h1*/{
   margin-right: 20px;
 }
 
+#origin {
+  padding: 15px;
+  background-color: #1f2640;
+}
+
 #movies {
   text-align: left;
 }

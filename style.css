@@ -65,3 +65,8 @@ h1 /*set color of h1*/{
   margin: 35px;
   height: 300px;
 }
+h2 {
+color:#E3D8C5;
+  margin-left: 20px;
+  margin-right: 20px;
+}

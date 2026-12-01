@@ -54,7 +54,7 @@ h1 /*set color of h1*/{
   outline: 2px solid red;
 }
 .paragraph {
-  background-color: lightblue;
+  background-color: #4c5265;
   padding: 20px;
   margin: 35px;
   height: 300px;

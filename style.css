@@ -32,7 +32,7 @@ body /*remove white space around edge*/{
 }
 
 body /*set background color to blackish*/ {
-  background-color: #181D24;
+  background-color: #121212;
 }
 
 .menu a:hover /*change color of links on hover*/ {          

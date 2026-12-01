@@ -44,7 +44,8 @@ h1 /*set color of h1*/{
   text-align: center;
   margin-left: 20px;
   margin-right: 20px;
-  ;
+  background-color: lightblue;
+  padding: 10px;
 }
 
 #movies {

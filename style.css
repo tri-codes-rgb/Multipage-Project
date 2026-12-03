@@ -48,7 +48,7 @@ h1 /*set color of h1*/{
 
 #origin {
   padding: 13px;
-  background-color: #1f2640;
+  background-color: #3b3b3b;
   margin-top: 5px;
 }
 
@@ -57,7 +57,7 @@ h1 /*set color of h1*/{
 }
 
 .paragraph {
-  background-color: #3b3b3b;
+  background-color: #262626;
   padding: 20px;
   margin: 35px;
   height: 300px;

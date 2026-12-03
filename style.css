@@ -56,9 +56,6 @@ h1 /*set color of h1*/{
   text-align: left;
 }
 
-* {
-  outline: 2px solid red;
-}
 .paragraph {
   background-color: #414f80;
   padding: 20px;

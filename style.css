@@ -80,3 +80,8 @@ h3 {
   margin-right: 10px;
   font-size: 1.25rem;
 }
+
+.movies-images {
+  width: 300px;
+  height: auto;
+}

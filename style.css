@@ -17,16 +17,15 @@ body /*remove white space around edge*/{
   font-weight: 200;
   font-size: clamp(1.5rem, 4vw, 2rem);
 }
-.menu /* create the nav bar*/ {
+.menu {
   position: sticky;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: clamp(1rem, 9vw, 20rem);
+  flex-direction: column;
+  align-items: stretch;
   padding: clamp(1rem, 3vw, 2.5rem) clamp(1rem, 4vw, 4rem);
   background-color: #808da0;
 }
@@ -86,9 +85,14 @@ h3 {
   height: auto;
 }
 .nav-title {
-  position: absolute;
-  top: 8px;
-  left: 10px;
-  margin: 0;
+  margin: 0 0 8px;
+  text-align: left;
   font-size: 20px;
+}
+
+.menu-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(1rem, 9vw, 20rem);
 }

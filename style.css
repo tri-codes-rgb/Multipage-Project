@@ -21,7 +21,8 @@ body /*remove white space around edge*/{
   position: sticky;
   top: 0;
   left: 0;
-  width: 100%;
+  width: 800px;
+  max-width: 100%;
   z-index: 1000;
   display: flex;
   flex-direction: column;

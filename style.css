@@ -75,3 +75,15 @@ h3 {
   margin-right: 100px;
   font-size: 1.25rem;
 }
+.home-image {
+  display: flex;
+  allign-items: flex-start;
+  gap: 20px;
+}
+.home-image-text {
+  flex: 1;
+}
+.home-image img{
+  width:250px;
+  max-width: 40%;
+  height: auto;

@@ -110,4 +110,12 @@ pre {
   height: auto;
   margin-inline: auto;
 }
+.footer {
+  width: 100%;
+  padding: 1rem;
+  margin-top: 2rem;
+  text-align: center;
+  color: #dedede;
+  background-color: #808da0;
+}
 

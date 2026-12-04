@@ -97,3 +97,9 @@ h3 {
   align-items: center;
   gap: clamp(1rem, 9vw, 20rem);
 }
+pre {
+  color: white;
+  margin-left: 10px
+  margin-right: 10px
+  font-size: 1.5rem
+}

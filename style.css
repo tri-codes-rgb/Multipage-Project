@@ -104,3 +104,9 @@ pre {
   margin-right: 10px
   font-size: 1.5rem
 }
+.timeline-image {
+  width: 70%;
+  height: auto;
+  margin-inline: auto;
+}
+
